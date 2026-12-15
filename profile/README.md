@@ -25,10 +25,9 @@ Building production-ready Micro-SaaS products, resilient workflow automations, a
 
 | Product | Domain & Focus | Key Architecture & Integrations |
 | :--- | :--- | :--- |
-| **Elo** (`elo.rotinasistemas.com.br`) | **Healthcare & Clinic Management** | Multi-professional scheduling, mobile-first patient portal, automated WhatsApp reminders (Twilio), strict multi-tenant RBAC, and privacy-first logging. |
-| **Cortamos / BarberPro** (`cortamos.rotinasistemas.com.br`) | **Barbershop & Salon SaaS** | Booking engine, commission & inventory control, automated WhatsApp Business API notifications, Stripe billing, and fiscal invoicing (NFS-e). |
-| **PropostaPro** | **Commercial Proposal Micro-SaaS** | End-to-end B2B proposal generation, tracking, and conversion workflows. |
-| **CobroPsi** | **Financial & Billing for Psychologists** | Recurring billing automation, payment tracking, and client management for mental health professionals. |
+| **Elo** (`elo.rotinasistemas.com.br`) | **Scheduling & Billing for Psychologists** | Appointments confirmed over WhatsApp (Twilio), no app for the patient, monthly closing and charges ready for psychologists and clinics, strict multi-tenant RBAC, and privacy-first logging. |
+| **Cortamos** (`cortamos.rotinasistemas.com.br`) | **Beauty Salon & Barbershop SaaS** | Booking link with the salon's own logo and color, team schedule, commission & inventory control, automated WhatsApp Business API notifications, Stripe billing, and fiscal invoicing (NFS-e). |
+| **CalculaGourmet** (`calculagourmet.rotinasistemas.com.br`) | **Recipe Costing & Pricing for Food Businesses** | Ingredient pantry, recipe cost and suggested selling price with exact cent arithmetic, printable technical sheets (PDF), and Stripe subscriptions with card and Pix. |
 | **Rotina Backoffice & Parceiros** | **Unified Operations & CRM Automation** | Cross-product admin console, partner commission engine, inbound webhook routing, and deterministic bot-suppression / human-handoff pipelines. |
 
 ---
@@ -45,5 +44,6 @@ Building production-ready Micro-SaaS products, resilient workflow automations, a
 ## 📬 Connect
 
 - **Founder & Lead Engineer:** [Mateus Bruno (@mateusbruno1)](https://github.com/mateusbruno1)
+- **Co-founder:** [Andrey Gil (@andrey-gil)](https://github.com/andrey-gil)
 - **Email:** `suporte@rotinasistemas.com.br` · `mateusbruno294@gmail.com`
 - **Time Zone:** Brazil (`UTC-3`) — Full overlap with US Eastern (`EST`) & async-first global collaboration.
